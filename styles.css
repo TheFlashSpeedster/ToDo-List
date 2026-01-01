@@ -1,0 +1,58 @@
+* {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: rgb(51, 50, 50);
+  color: white;
+}
+
+h1 {
+  text-align: center;
+}
+
+.todo-grid {
+  display: grid;
+  grid-template-columns: 50% 30% 20%;
+  column-gap: 5px;
+  row-gap: 15px;
+  margin-top: 20px;
+  align-items: center;
+}
+
+#todo-input {
+  padding: 10px;
+  font-size: 15px;
+  border: rgb(11, 162, 173) 2px solid;
+  border-radius: 20px;
+  width: 85%;
+}
+
+#todo-date {
+  padding: 10px;
+  font-size: 15px;
+  border: rgb(11, 162, 173) 2px solid;
+  border-radius: 20px;
+  width: 70%;
+}
+
+.btn-add {
+  padding: 10px;
+  background-color: green;
+  border: none;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+.btn-delete {
+  padding: 10px;
+  background-color: rgb(170, 0, 0);
+  border: none;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:active {
+  border: 2px cyan solid;
+}
